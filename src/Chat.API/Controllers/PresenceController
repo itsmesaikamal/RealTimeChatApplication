@@ -1,0 +1,34 @@
+using Chat.Application.Interfaces;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Chat.API.Controllers{
+
+[ApiController]
+[Route("api/presence")]
+[Authorize]
+public class PresenceController : ControllerBase
+{
+    private readonly IPresenceService _presenceService;
+
+    public PresenceController(
+        IPresenceService presenceService)
+    {
+        _presenceService = presenceService;
+    }
+
+    [HttpGet("status/{userId}")]
+    public async Task<IActionResult> GetStatus(
+        string userId)
+    {
+        var online =
+            await _presenceService
+                .IsOnlineAsync(userId);
+
+        return Ok(new
+        {
+            Online = online
+        });
+    }
+}
+}

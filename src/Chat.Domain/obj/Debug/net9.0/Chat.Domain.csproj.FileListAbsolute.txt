@@ -1,0 +1,33 @@
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.deps.json
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.dll
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.pdb
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.AssemblyInfoInputs.cache
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.AssemblyInfo.cs
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.csproj.CoreCompileInputs.cache
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.dll
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\refint\Chat.Domain.dll
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.pdb
+C:\Users\saika\OneDrive\Documents\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\ref\Chat.Domain.dll
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.deps.json
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.dll
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.pdb
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.AssemblyInfoInputs.cache
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.AssemblyInfo.cs
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.csproj.CoreCompileInputs.cache
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.dll
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\refint\Chat.Domain.dll
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.pdb
+D:\PersonalProjects\RealtimeChatApp\src\Chat.Domain\obj\Debug\net9.0\ref\Chat.Domain.dll
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.deps.json
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.dll
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\bin\Debug\net9.0\Chat.Domain.pdb
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.AssemblyInfoInputs.cache
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.AssemblyInfo.cs
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.csproj.CoreCompileInputs.cache
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.dll
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\obj\Debug\net9.0\refint\Chat.Domain.dll
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\obj\Debug\net9.0\Chat.Domain.pdb
+D:\PersonalProjects\RealtimeChatApp - Copy\src\Chat.Domain\obj\Debug\net9.0\ref\Chat.Domain.dll

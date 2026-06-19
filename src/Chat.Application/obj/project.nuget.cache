@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "nr0m6JWdtoo=",
+  "success": true,
+  "projectFilePath": "D:\\PersonalProjects\\RealtimeChatApp - Copy\\src\\Chat.Application\\Chat.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\saika\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
